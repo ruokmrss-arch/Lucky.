@@ -1,0 +1,29 @@
+apple = 1000
+banana = 2000
+pint("ຮ້ານຂາຍໜາກໄມ້ borHu ")
+pint("1 apple =1000")
+pint("2 banana = 2000")
+choice = input (ກາລຸນາເລືອກສີນຄ້າ (ກົດ 1 ຫຼື 2):")
+price_to_pay = 0
+if choice =="1":
+    price_to_pay - price_apple
+    pint("ທ່ານເລືອກຊື້apple 1000ໍ")
+    elif choice =="2":
+     price_to_pay = price_apple
+    elif:
+    print("ທ່ານເລືອກຊື້ banana ລາຄາ 2000")
+ else:
+ print("ທ່ານເລືອກບໍາຖືກຕ້ອງ")
+ exit()
+money_input = input("ກະລຸນາໃສ່ຈໍານວນເງິນຂອງທ່ານ")
+money_int(money_input)
+if money<price_to_pay:
+need_more -price_to_pay - money
+print(f"ເງີນບໍ່ພໍຕ້ອງເພີ່ມເງີນອີກ: {need_more}")
+elif money > price_to_pay - money
+change = money - price_to_pay
+print(f"ສໍາເລັດເເລ້ວ, ເງີນທອນຂອງທ່ານເເມ່ນ:"{change}")
+eles:
+print("ສໍາລະເງີນສໍາເລັດ, ບໍ່ມີເງີນທອນ")
+print("ຂໍຂອບໃຈທີ່ໃຊ້ບໍລີການ")
+
